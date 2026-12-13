@@ -34,7 +34,7 @@
   `MAKEFUN_OUTPUT_DIR`（未设时用 dist/）并写 dossier.json；输出确定性，
   不含时间戳与随机数
 - `screenshots/` — 标题 / 咬钩 / 收线 / 钓获四张画面
-- `vendor/makefun-game.ts` — 占位，提交前替换为官方 kit 原样文件
+- `vendor/makefun-game.ts` — 官方 kit 原样文件
 - `LICENSE` — MIT
 
 ## English summary
